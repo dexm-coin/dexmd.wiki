@@ -8,11 +8,16 @@ Create a wallet
 
 ```sh
 $ ./dexm mw [filename]
-$ ./dexm mw myWallet
-INFO[0000] Generated wallet DexmwEY1q3adpWHpPVx1cx4e7YDMSaWl634a5be
 ```
 - [filename] : Name of the file where it will save your wallet
 
+Example
+```sh
+$ ./dexm mw myWallet
+INFO[0000] Generated wallet DexmwEY1q3adpWHpPVx1cx4e7YDMSaWl634a5be
+```
+
+### Vanity Wallet
 
 Create a vanity wallet
 
@@ -25,6 +30,6 @@ $ ./dexm mvw [filename] [regex]  [cores]
 
 Example
 ```sh
-$ ./dexm mvw myWallet God 100
+$ ./dexm mvw myWallet God 20
 INFO[0020] Found wallet: DexmGod4Vkp6mf3ZgXZDhnVY7ATnpCBl212aa72e
 ```
